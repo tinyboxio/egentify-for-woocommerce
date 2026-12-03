@@ -4,7 +4,7 @@ AI-powered customer support widget for WooCommerce. Connects your store to [Egen
 
 📦 **Available on WordPress.org:** [AI Chatbot & Helpdesk Agent for WooCommerce](https://wordpress.org/plugins/egentify-for-woocommerce/)
 
-[![Watch Egentify for WooCommerce in action](https://img.youtube.com/vi/0Om1auAoTHU/maxresdefault.jpg)](https://www.youtube.com/watch?v=0Om1auAoTHU)
+[![Watch Egentify for WooCommerce in action](https://img.youtube.com/vi/NtkTaC3MBc4/maxresdefault.jpg)](https://www.youtube.com/watch?v=NtkTaC3MBc4)
 
 ## Install
 
